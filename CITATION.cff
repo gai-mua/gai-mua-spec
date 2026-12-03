@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this specification, please cite it as below."
+title: "GAI-MUA: The Engineering Specification, version 1.0.0"
+abstract: "1,724 pages, thirteen parts, 1,716 normative requirements, each traced to its source and to the code and tests that implement it."
+version: "1.0.0"
+date-released: "2026-12-02"
+license: "CC-BY-NC-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24745109"
+    description: "Zenodo record of the specification"
+url: "https://grothendiecklab.com/gai-mua/"
+authors:
+  - family-names: Liu
+    given-names: Vincent
+    orcid: "https://orcid.org/0009-0000-8718-222X"
+    affiliation: "WiseMotif.ai"
